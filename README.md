@@ -6,7 +6,7 @@ The main program is `caf_live_alignment.py`. Its `APP_TITLE` identifies **v4.6.1
 
 ## Install and run (Windows)
 
-**Keep `caf_live_alignment.py` and `kinesis_lp_controller.py` in the same folder.** Keep `requirements.txt` and `requirements-hardware.txt` in that project folder too. The CAF GUI imports the adjacent controller file for optional lens control. Thorlabs Kinesis itself is installed separately in Windows; its installation location is described below.
+This release includes the CAF GUI and installation files, but **excludes both Kinesis Python programs**. Image analysis runs without them. Optional lens control requires the original `kinesis_lp_controller.py`, obtained separately from the author: **keep it and `caf_live_alignment.py` in the same folder**. Keep the requirements files in that project folder too. Thorlabs Kinesis software is installed separately in Windows; its installation location is described below.
 
 Install **64-bit Python 3.11**, including Tcl/Tk and the Windows Python launcher. Open PowerShell or Command Prompt **in this downloaded project folder**, then run:
 
@@ -73,7 +73,7 @@ Use a fresh output folder per run: CSVs may be appended, existing PNG numbers af
 
 ## Optional Thorlabs stage control
 
-The supplied `kinesis_lp_controller.py` uses **Python.NET** (`import clr`) to load Thorlabs .NET assemblies and import `System.Decimal`. Do not install the unrelated `clr` package. Keep the controller beside `caf_live_alignment.py`.
+The original `kinesis_lp_controller.py`, inspected locally but **not included in this repository**, uses **Python.NET** (`import clr`) to load Thorlabs .NET assemblies and import `System.Decimal`. Obtain that original module separately from the author for automatic lens positioning; installing `requirements-hardware.txt` alone does not provide it. Do not install the unrelated `clr` package. Keep the controller beside `caf_live_alignment.py`. The following hardware details describe that inspected original module.
 
 1. Download Kinesis and the appropriate device drivers from the official [Thorlabs Motion Control software page](https://www.thorlabs.com/software-pages/Motion_Control). Match Kinesis and Python architecture (64-bit for the installation above), and install the runtime prerequisites specified by the vendor installer. The [Thorlabs Kinesis guide](https://media.thorlabs.com/contentassets/5f57e82e38004e2aa5dfd0071bcf0732/kinesis_with_c_quick_start_guide.pdf) explains build selection.
 2. The unchanged controller expects these absolute paths:
@@ -111,19 +111,18 @@ Windows validation on 2026-11-27 used 64-bit Python **3.11.18** in an existing C
 
 The clean Python.org/`py` virtual-environment installation recipe has not been executed on a fresh computer. Participant data, long acquisitions, scientific accuracy, Python.NET/Thorlabs assembly loading, homing and physical motion remain unverified by these checks. Unpinned requirements are not a frozen reproduction of the test environment.
 
-The proposed release contains seven files:
+This GitHub release contains six files:
 
 ```text
 caf_live_alignment.py
-kinesis_lp_controller.py
-kinesis_lens_cycle_gui.py
+LICENSE
 README.md
 requirements.txt
 requirements-hardware.txt
 .gitignore
 ```
 
-`.gitignore` permits only these root files and excludes everything else by default, including participant/session data, outputs, virtual environments, caches and vendor binaries. No local files are deleted. Add future documentation or approved synthetic examples explicitly to the allowlist. Ignore rules do not remove already tracked files; review the proposed upload before publishing. This project was not initialized as a Git repository, committed, pushed or published during preparation.
+`.gitignore` permits only these root files and excludes everything else by default, including both Kinesis Python files, participant/session data, outputs, virtual environments, caches and vendor binaries. No local files are deleted. Add future documentation or approved synthetic examples explicitly to the allowlist. Ignore rules do not remove already tracked files; review the file list before making the repository public.
 
 ## Author
 

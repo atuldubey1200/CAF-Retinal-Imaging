@@ -1,0 +1,43 @@
+# Release allowlist: exclude arbitrary participant/acquisition filenames by default.
+# These rules do not delete local files or remove already tracked files.
+/*
+!/caf_live_alignment.py
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/requirements-hardware.txt
+!/.gitignore
+
+# Kinesis source files are intentionally excluded from this GitHub release.
+/kinesis_lp_controller.py
+/kinesis_lens_cycle_gui.py
+
+# Explicit cache, environment, vendor, and generated-output exclusions.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.dll
+*.exe
+*.msi
+SLO/
+FLUO/
+aligned_SLO/
+aligned_FLUO/
+aligned_SLO_16bit/
+aligned_FLUO_16bit/
+FLUO_blocks/
+*.csv
+*.png
+*.tif
+*.tiff
+*.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+*.txt
+!/requirements.txt
+!/requirements-hardware.txt
