@@ -2722,6 +2722,17 @@ class LiveApp(tk.Tk):
 
         f_plotctl = ttk.LabelFrame(root, text="Live Mean + Displacement (Pop-out)")
         f_plotctl.pack(fill=tk.X, pady=(0, 10))
+        ttk.Label(
+            f_plotctl,
+            text=(
+                "Before Start Live, click Open Live Mean Window and Open Live AOS Window.\n"
+                "Keep both windows open during processing. CAF/AOS calculations require the AOS window."
+            ),
+            justify=tk.LEFT,
+            anchor="w",
+            foreground="#8A3B00",
+            wraplength=1100,
+        ).pack(fill=tk.X, padx=8, pady=(6, 2))
         p1 = ttk.Frame(f_plotctl)
         p1.pack(fill=tk.X, padx=8, pady=6)
         ttk.Checkbutton(

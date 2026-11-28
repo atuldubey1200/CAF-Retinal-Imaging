@@ -52,7 +52,7 @@ The search is not recursive. A reflectance directory name contains `slo` or `ref
 
 1. Under **Folders**, use **Browse…** beside **Session Root (auto-discovers SLO/FLUO):** to select the parent session folder shown above.
 2. Set **Output Root (creates SLO / FLUO / aligned_*):** to a new, empty folder separate from the session, preferably outside the repository.
-3. Click **Open Live AOS Window** and keep it open for CAF/AOS calculations. Click **Open Live Mean Window** for live signal and displacement plots.
+3. Before clicking **Start Live**, click **Open Live Mean Window** and **Open Live AOS Window**. **Keep both live windows open throughout processing.** CAF/AOS calculations require the AOS window to remain open; the Mean window displays live signal and displacement plots.
 4. In an image-analysis-only environment, leave the motor options off and click **Start Live**. Existing stable files and newly arriving files are processed. A suitable SLO registration reference is selected automatically. Summary images update every 10 accepted frames by default; CAF can initially be unavailable until sufficient data and a valid AOS estimate exist.
 5. Click **Stop** to stop processing.
 
