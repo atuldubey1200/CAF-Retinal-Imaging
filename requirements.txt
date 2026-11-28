@@ -1,0 +1,6 @@
+# Image analysis. Tested versions are documented in README.md, not minimums.
+# Tkinter/Tcl/Tk comes with the Python installation, not pip.
+numpy
+opencv-python
+pillow
+matplotlib

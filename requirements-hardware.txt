@@ -1,0 +1,4 @@
+# All image-analysis dependencies plus the optional Python.NET bridge.
+-r requirements.txt
+pythonnet
+# Install Thorlabs Kinesis, drivers, DLLs and runtime separately; see README.md.
