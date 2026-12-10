@@ -2,7 +2,11 @@
 """
 Created on Wed Apr 30 16:56:11 2025
 
-@author: atuld
+@author: Atul Kumar Dubey, Ph.D.
+@position: Beckman Postdoctoral Fellow
+@affiliation: University of California, Irvine (UCI)
+@uci_email: atulkumd@hs.uci.edu
+@gmail: atuldubey413@gmail.com
 """
 
 import os
