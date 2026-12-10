@@ -71,6 +71,39 @@ Everything is written beneath **Output Root**:
 
 Use a fresh output folder per run: CSVs may be appended, existing PNG numbers affect indexing, and summary images are overwritten. Closing the AOS window suspends CAF calculations. **Stop** stops processing and worker threads; it does not issue a vendor emergency-stop or disconnect command.
 
+## Retinal displacement analysis (x − x₀)
+
+`retinal_displacement.py` calculates horizontal peak-position displacement relative to a user-selected reference image.
+
+Each image is converted to 8-bit grayscale, and pixel intensities are summed down each column. The column with the highest summed intensity defines **x**; the corresponding peak in the reference image defines **x₀**. The reported displacement is **x − x₀, in pixels**.
+
+### Run displacement analysis
+
+Uses NumPy, Pillow, Matplotlib, and Tkinter, already covered by the installation instructions above. No additional Python packages are required.
+
+```console
+.\.venv\Scripts\python.exe retinal_displacement.py
+```
+
+1. In **Select Folder with 120 PNG Images**, choose the folder containing your input PNG frames.
+2. In **Select Reference Image**, choose the reference PNG.
+3. The program calculates displacement for each frame and displays a plot with a dashed red line showing the mean signed displacement.
+
+### Displacement outputs
+
+Both files are saved in the selected input folder:
+
+- `displacement_results_120.csv` — columns `Frame` and `x_minus_x0`.
+- `displacement_plot_with_average.png` — displacement plot with its mean line.
+
+### Input and interpretation notes
+
+- The program processes every file ending in lowercase `.png` in the selected folder. Despite the dialog and CSV names, it does not require exactly 120 frames. Select a nonempty folder containing only input frames.
+- Files are sorted alphabetically. Use zero-padded names such as `frame001.png`, `frame002.png`, and `frame010.png` to preserve frame order.
+- Use images with consistent dimensions and spatial sampling. Results are in pixels; the program does not convert them to micrometres.
+- This measures the position of the intensity-projection peak. Changes in image intensity or structure can shift that peak independently of retinal motion.
+- Existing output files are overwritten. **Move the generated plot out of the input folder before rerunning**, because otherwise it will also be processed as an input PNG.
+
 ## Optional Thorlabs stage control
 
 The original `kinesis_lp_controller.py`, inspected locally but **not included in this repository**, uses **Python.NET** (`import clr`) to load Thorlabs .NET assemblies and import `System.Decimal`. Obtain that original module separately from the author for automatic lens positioning; installing `requirements-hardware.txt` alone does not provide it. Do not install the unrelated `clr` package. Keep the controller beside `caf_live_alignment.py`. The following hardware details describe that inspected original module.
@@ -111,10 +144,11 @@ Windows validation on 2026-11-27 used 64-bit Python **3.11.18** in an existing C
 
 The clean Python.org/`py` virtual-environment installation recipe has not been executed on a fresh computer. Participant data, long acquisitions, scientific accuracy, Python.NET/Thorlabs assembly loading, homing and physical motion remain unverified by these checks. Unpinned requirements are not a frozen reproduction of the test environment.
 
-This GitHub release contains six files:
+This GitHub release contains seven files:
 
 ```text
 caf_live_alignment.py
+retinal_displacement.py
 LICENSE
 README.md
 requirements.txt

@@ -2,6 +2,7 @@
 # These rules do not delete local files or remove already tracked files.
 /*
 !/caf_live_alignment.py
+!/retinal_displacement.py
 !/LICENSE
 !/README.md
 !/requirements.txt
