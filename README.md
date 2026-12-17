@@ -180,7 +180,7 @@ requirements-hardware.txt
 .gitignore
 ```
 
-`.gitignore` permits only these root files and excludes everything else by default, including both Kinesis Python files, participant/session data, outputs, virtual environments, caches and vendor binaries. No local files are deleted. Add future documentation or approved synthetic examples explicitly to the allowlist. Ignore rules do not remove already tracked files; review the file list before making the repository public.
+`.gitignore` permits only these root files and excludes everything else by default, including both Kinesis Python files, participant/session data, outputs, virtual environments, caches and vendor binaries. No local files are deleted.
 
 ## Author
 
