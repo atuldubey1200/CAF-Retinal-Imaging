@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use the CAF software, framework or retinal displacement analysis, please cite the preprint below."
+title: "CAF retinal imaging software"
+type: software
+authors:
+  - family-names: Dubey
+    given-names: Atul Kumar
+    orcid: "https://orcid.org/0000-0002-0568-5729"
+repository-code: "https://github.com/atuldubey1200/CAF-Retinal-Imaging"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Dynamic Optical Stability in Two-Photon Ophthalmoscopy for Human In vivo Retinal Imaging using Common Alignment Factor Framework"
+  authors:
+    - family-names: Dubey
+      given-names: Atul Kumar
+      orcid: "https://orcid.org/0000-0002-0568-5729"
+    - family-names: Aguas
+      given-names: Raphael Francis L.
+    - family-names: Browne
+      given-names: Andrew W.
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.25766"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.25766"
