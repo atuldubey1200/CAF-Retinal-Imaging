@@ -4,6 +4,30 @@ CAF (Common Alignment Factor) processes paired reflectance/SLO and fluorescence 
 
 The main program is `caf_live_alignment.py`. Its `APP_TITLE` identifies **v4.6.18**, including R2LP and BLOCK-CAF AutoLP. The introductory docstring also contains older v4.6.6 text; only one CAF main script is present. Execution enters `main()` and then `LiveApp().mainloop()`.
 
+## Citation
+
+If you use this software, the Common Alignment Factor (CAF) framework, or the retinal displacement analysis in your research, please cite the following preprint:
+
+Dubey, A. K., Aguas, R. F. L., & Browne, A. W. (2026). **Dynamic Optical Stability in Two-Photon Ophthalmoscopy for Human In vivo Retinal Imaging using Common Alignment Factor Framework.** *arXiv*, 2612.25766.
+
+📄 **Preprint:** [arXiv:2612.25766](https://arxiv.org/abs/2612.25766)  
+📥 **Full-text PDF:** [Download PDF](https://arxiv.org/pdf/2612.25766)
+
+<details>
+<summary>BibTeX citation</summary>
+
+```bibtex
+@article{dubey2026dynamic,
+  title = {Dynamic Optical Stability in Two-Photon Ophthalmoscopy for Human In vivo Retinal Imaging using Common Alignment Factor Framework},
+  author = {Dubey, Atul Kumar and Aguas, Raphael Francis L. and Browne, Andrew W.},
+  journal = {arXiv preprint arXiv:2612.25766},
+  year = {2026},
+  url = {https://arxiv.org/abs/2612.25766}
+}
+```
+
+</details>
+
 ## Install and run (Windows)
 
 This release includes the CAF GUI and installation files, but **excludes both Kinesis Python programs**. Image analysis runs without them. Optional lens control requires the original `kinesis_lp_controller.py`, obtained separately from the author: **keep it and `caf_live_alignment.py` in the same folder**. Keep the requirements files in that project folder too. Thorlabs Kinesis software is installed separately in Windows; its installation location is described below.
